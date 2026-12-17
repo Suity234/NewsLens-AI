@@ -1,0 +1,9 @@
+final_bert_model/
+bert_checkpoints/
+tokenized_dataset.zip
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+
+app.py.backup
