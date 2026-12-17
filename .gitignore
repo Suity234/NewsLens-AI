@@ -2,8 +2,12 @@ final_bert_model/
 bert_checkpoints/
 tokenized_dataset.zip
 __pycache__/
-.ipynb_checkpoints/
 *.pyc
+.ipynb_checkpoints/
 .env
-
 app.py.backup
+app_advanced_backup_*.py
+app_advanced_recovered.py
+app_before_advanced.py
+app_before_html_indent_fix.py
+newslens_batch_predictions.csv/
