@@ -1,150 +1,133 @@
-# NewsLens-AI
-### Intelligent News Classification Using Fine-Tuned BERT
-[🚀 Live Demo](https://8502-m-s-use1b9-38jjo177k3kpe-b.us-east1.prod.r.colab.dev/)
+# 📰 NewsLens-AI
+### Intelligent News Classification Using a Fine-Tuned BERT Transformer
 
-NewsLens-AI is an advanced Natural Language Processing (NLP)
-application that automatically classifies news articles into
-four categories using a fine-tuned BERT Transformer model.
-
+[🚀 Live Demo](https://newslens-ai-ntlxy6nnopoc94zptt6mzy.streamlit.app/) | [🤗 Hugging Face Model](https://huggingface.co/SUITY123/newslens-ai-bert)
 ## 1. Project Overview
 
-The system uses deep learning and Transformer-based NLP
-to understand news text and predict its category.
+NewsLens-AI is a deep-learning application that automatically classifies news articles into four categories using a fine-tuned BERT (Bidirectional Encoder Representations from Transformers) model.
 
-Supported categories:
+The system uses contextual language representations to understand article content and predict its most relevant category.
+
+**Supported categories:**
 - World
 - Sports
 - Business
 - Sci/Tech
 
-## 2. Technologies
+## 2. Key Features
 
-- Python
-- PyTorch
-- Hugging Face Transformers
-- BERT
-- Streamlit
-- Pandas
-- Scikit-learn
-- Matplotlib
+- Fine-tuned BERT Transformer for text classification.
+- Context-aware natural language processing.
+- Four-category news classification.
+- Prediction confidence scores.
+- Category probability distribution visualization.
+- Batch analysis capabilities.
+- Model performance dashboard.
+- Interactive Streamlit interface.
 
-## 3. Model Architecture
+## 3. Technologies Used
 
-The project uses a fine-tuned BERT model for
-four-class sequence classification.
+| Technology | Purpose |
+|---|---|
+| Python | Core programming |
+| PyTorch | Deep learning |
+| BERT | Transformer architecture |
+| Hugging Face Transformers | Model fine-tuning and inference |
+| Pandas | Data processing |
+| Scikit-learn | Model evaluation |
+| Streamlit | Web application |
+| Matplotlib | Evaluation visualization |
 
-The model processes input text through tokenization,
-Transformer-based contextual representations and
-a classification head.
+## 4. Model Performance
 
-Maximum input length: 512 tokens.
+The fine-tuned BERT model was evaluated on an independent test set.
 
-Model repository:
-https://huggingface.co/SUITY123/newslens-ai-bert
-
-## 4. Model Evaluation
-
-The model was evaluated on unseen test data.
-
-| Metric | Score |
+| Metric | Result |
 |---|---:|
-| Accuracy | 94.67% |
-| Macro Precision | 94.69% |
-| Macro Recall | 94.67% |
-| Macro F1-score | 94.67% |
+| Test Accuracy | **94.67%** |
+| Test Samples | **7,600** |
+| Classification Categories | **4** |
 
-### Per-category F1-score
+The evaluation workflow also includes:
+- Precision
+- Recall
+- F1-score
+- Confusion matrix
 
-| Category | F1-score |
-|---|---:|
-| World | 95.67% |
-| Sports | 98.68% |
-| Business | 91.83% |
-| Sci/Tech | 92.52% |
+*Note: Additional metric values should be reported directly from the saved evaluation results.*
 
-Evaluation outputs:
-- classification_report.json
-- confusion_matrix.png
+## 5. Model Architecture
 
-## 5. Web Application
+The application follows this pipeline:
 
-The project includes an interactive Streamlit application.
+1. News article input.
+2. Text preprocessing and tokenization.
+3. BERT contextual representation.
+4. Classification layer.
+5. Softmax probability calculation.
+6. Predicted category and confidence visualization.
 
-Features:
-- News article text input.
-- Automatic category prediction.
-- Prediction confidence.
-- Probability distribution across all four categories.
-- Real-time model inference.
+## 6. Live Application
 
-## 6. Project Structure
+Try NewsLens-AI through the deployed Streamlit application:
 
-NewsLens-AI/
-|
-|-- app.py
-|-- app.py.backup
-|-- tokenized_dataset.zip
-|-- final_bert_model/
-|-- bert_checkpoints/
-|-- evaluation_results/
-|   |-- classification_report.json
-|   |-- confusion_matrix.png
-|-- docs/
-|   |-- TECHNICAL_DOCUMENTATION.md
-|-- README.md
-|-- requirements.txt
+[Open Live Application](https://newslens-ai-ntlxy6nnopoc94zptt6mzy.streamlit.app/)
 
 ## 7. Installation
 
 Clone the repository:
 
-git clone https://github.com/SUITY123/NewsLens-AI.git
-
-Navigate into the project:
-
+```bash
+git clone https://github.com/Suity234/NewsLens-AI.git
 cd NewsLens-AI
+```
 
 Install dependencies:
 
+```bash
 pip install -r requirements.txt
+```
 
-## 8. Run the Application
+Run the application:
 
-Launch the Streamlit application:
-
+```bash
 streamlit run app.py
+```
 
-The application will open in your browser.
+## 8. Pre-trained Model
 
-The fine-tuned model is hosted on Hugging Face
-and is loaded automatically by the application.
+The fine-tuned BERT model is hosted on Hugging Face:
 
-## 9. Results
+[SUITY123/newslens-ai-bert](https://huggingface.co/SUITY123/newslens-ai-bert)
 
-The model achieved 94.67% accuracy on the unseen
-evaluation dataset.
+## 9. Project Structure
 
-Sports achieved the highest F1-score,
-while Business and Sci/Tech provide opportunities
-for further improvement.
-
-The application was successfully tested using
-articles from all four categories.
+```text
+NewsLens-AI/
+│
+├── .streamlit/
+├── docs/
+├── evaluation_results/
+├── app.py
+├── requirements.txt
+├── README.md
+└── .gitignore
+```
 
 ## 10. Future Improvements
 
-- Batch news classification.
-- Advanced error analysis.
-- Model comparison with other Transformer architectures.
-- Semantic search and document retrieval.
-- Further inference optimization.
+- Expand classification categories.
+- Improve model generalization.
+- Add multilingual news classification.
+- Explore advanced Transformer architectures.
+- Optimize inference performance.
 
-## 11. Author
+## Author
 
-Developed as an advanced NLP and Deep Learning
-portfolio project.
+**Suity234**
 
-**Model:** Fine-tuned BERT Transformer  
-**Model Hosting:** Hugging Face  
-**Application:** Streamlit  
-**Repository:** SUITY123/newslens-ai-bert
+Artificial Intelligence | Machine Learning | Natural Language Processing | Deep Learning
+
+GitHub: https://github.com/Suity234
+
+Hugging Face: https://huggingface.co/SUITY123
