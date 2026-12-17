@@ -1,5 +1,6 @@
 # NewsLens-AI
 ### Intelligent News Classification Using Fine-Tuned BERT
+[🚀 Live Demo](https://8502-m-s-use1b9-38jjo177k3kpe-b.us-east1.prod.r.colab.dev/)
 
 NewsLens-AI is an advanced Natural Language Processing (NLP)
 application that automatically classifies news articles into
